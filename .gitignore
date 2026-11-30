@@ -6,3 +6,7 @@ bench.txt
 index.txt
 
 /linux/target/
+
+# caché local de graft — regenerable (graft build), no se commitea
+graft/.cache/
+graft/.graph/
